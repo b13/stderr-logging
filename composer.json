@@ -12,12 +12,12 @@
 		"docker",
 		"container"
 	],
-	"homepage": "https://b13.com",
+	"homepage": "https://b13.com/?utm_source=packagist&utm_medium=referral&utm_campaign=stderr-logging",
 	"authors": [
 		{
 			"name": "b13 GmbH",
 			"email": "typo3@b13.com",
-			"homepage": "https://b13.com",
+			"homepage": "https://b13.com/?utm_source=packagist&utm_medium=referral&utm_campaign=stderr-logging",
 			"role": "Developer"
 		}
 	],
