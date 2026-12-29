@@ -24,7 +24,7 @@
 	"support": {
 		"issues": "https://github.com/b13/stderr-logging/issues",
 		"source": "https://github.com/b13/stderr-logging",
-		"docs": "https://github.com/b13/stderr-logging#readme"
+		"docs": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=stderr-logging"
 	},
 	"require": {
 		"php": "^8.2",
